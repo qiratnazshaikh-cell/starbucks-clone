@@ -1,0 +1,583 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --font-family:  "Lato", sans-serif;
+}
+/* body{
+    background-color: black;
+} */
+#logo{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+   
+}
+.logo{
+    vertical-align: middle;
+    padding: 20px 20px 20px 15px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 0px 40px;
+    width: 100%;
+    height: 100px;
+}
+.list-items{
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+}
+ul li{
+    list-style-type: none;
+    padding: 5px;
+    margin: 5px;
+}
+ul li a{
+    text-decoration: none;
+    display: flex;
+    padding: 5px;
+    color: black;
+    font-family:  var(--font-family);
+    font-weight: 900;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+ul li a:hover{
+    color: #00754A;
+    cursor: pointer;
+}
+.nav-btns{
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+}
+.btn-1{
+    border: 1px solid black;
+    padding: 7px 16px;
+    background-color: white;
+    border-radius: 50px;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: .4s;
+}
+.btn-1 a{
+    text-decoration: none;
+    color: black;
+}
+
+.btn-2{
+    border: 1px solid black;
+    padding: 7px 16px;
+    background-color: black;
+    border-radius: 50px;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: .4s;
+}
+.btn-2 a{
+    text-decoration: none;
+    color: white;
+}
+.btn-1:hover{
+    background-color: lightgray;
+}
+.btn-2:hover{
+    background-color: rgb(111, 108, 108);
+}
+.announcement{
+    background-color: #32462f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 0px;
+    gap: 20px;
+}
+.announcement p{
+    color: white;
+    font-family: var(--font-family);
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+.announcement a{
+    text-decoration: none;
+    color: white;
+    border: 2px solid white;
+    border-radius: 50px;
+    margin: 15px 0px 0px 15px;
+    padding: 3px 12px;
+    font-weight: 400;
+    transition: .3s;
+}
+.announcement a:hover{
+    background-color: #006241;
+    cursor: pointer;
+}
+
+/* main section */
+
+
+/* row1 */
+.row-1{
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    text-align: center;
+}
+.row-1img {
+    overflow: hidden; /* Keeps everything clean */
+  
+}
+.row-1img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fills the box without stretching */
+    display: block;    /* Removes bottom gap */
+}
+
+
+.row-1text {
+    background-color: #006342;
+    width: 100%;
+    padding: 32px 48px;
+    
+}
+.row-1text h1{
+    color: white;
+    font-family: var(--font-family);
+    font-size: 24px;
+    margin: 0px 0px 24px;
+    padding-top: 3.2rem;
+}
+.row-1text p{
+    color: white;
+    font-family: var(--font-family);
+    line-height: 1.75;
+    font-weight: 700;
+    font-size: 19px;
+}
+.row-1text button {
+    margin-top: 2rem;
+    padding: 7px 16px;
+    border-radius: 50px;
+    /* The "Exact" Look */
+    background-color:white; /* Transparent background */
+    border: 1px solid white;       /* Thin white border */
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.row-1text button a {
+    font-family: var(--font-family);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px; /* Slightly smaller for the professional look */
+    color: #00754A;    /* White text to match the border */
+    transition: .3s;
+}
+
+/* Hover effect: Subtle fill */
+.row-1text button:hover {
+   background-color: rgba(255, 255, 255, 0.8);
+}
+
+
+/* row 2 */
+.row-2{
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    text-align: center;
+}
+.row-2img {
+    overflow: hidden; /* Keeps everything clean */
+}
+.row-2img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fills the box without stretching */
+    display: block;    /* Removes bottom gap */
+}
+
+
+.row-2text {
+    background-color: #f5f1eb;
+    width: 110%;
+    padding: 32px 48px;
+}
+.row-2text h1{
+    color: #006342;
+    font-family: var(--font-family);
+    font-size: 24px;
+    margin: 0px 0px 24px;
+    padding-top: 3.2rem;
+}
+.row-2text p{
+    color: #006342;
+    font-family: var(--font-family);
+    line-height: 1.75;
+    font-weight: 700;
+    font-size: 19px;
+}
+.row-2text button {
+    margin-top: 2rem;
+    padding: 7px 16px;
+    border-radius: 50px;
+    /* The "Exact" Look */
+    background-color:  #f5f1eb; /* Transparent background */
+    border: 1px solid black;       /* Thin white border */
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.row-2text button a {
+    font-family: var(--font-family);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px; /* Slightly smaller for the professional look */
+    color: #00754A;   
+}
+
+/* Hover effect: Subtle fill */
+.row-2text button:hover {
+ background-color: rgb(0, 117, 74, 0.2);
+}
+
+/* row 3 */
+.row-3{
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    text-align: center;
+}
+.row-3img {
+    overflow: hidden; /* Keeps everything clean */
+  
+}
+.row-3img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fills the box without stretching */
+    display: block;    /* Removes bottom gap */
+}
+
+
+.row-3text {
+    background-color: #006342;
+    width: 100%;
+    padding: 32px 48px;
+    
+}
+.row-3text h1{
+    color: white;
+    font-family: var(--font-family);
+    font-size: 24px;
+    margin: 0px 0px 24px;
+    padding-top: 3.2rem;
+}
+.row-3text p{
+    color: white;
+    font-family: var(--font-family);
+    line-height: 1.75;
+    font-weight: 700;
+    font-size: 19px;
+}
+.row-3text button {
+    margin-top: 2rem;
+    padding: 7px 16px;
+    border-radius: 50px;
+    /* The "Exact" Look */
+    background-color:white; /* Transparent background */
+    border: 1px solid white;       /* Thin white border */
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.row-3text button a {
+    font-family: var(--font-family);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px; /* Slightly smaller for the professional look */
+    color: #00754A;    /* White text to match the border */
+    transition: .3s;
+}
+
+/* Hover effect: Subtle fill */
+.row-3text button:hover {
+   background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* row 4 */
+.row-4{
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    text-align: center;
+}
+.row-4img {
+    overflow: hidden; /* Keeps everything clean */
+}
+.row-4img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fills the box without stretching */
+    display: block;    /* Removes bottom gap */
+}
+
+
+.row-4text {
+    background-color: #f5f1eb;
+    width: 110%;
+    padding: 32px 48px;
+}
+.row-4text h1{
+    color: #5f4633;
+    font-family: var(--font-family);
+    font-size: 24px;
+    margin: 0px 0px 24px;
+    padding-top: 3.2rem;
+}
+.row-4text h1 span{
+    font-style: italic;
+}
+.row-4text p{
+    color: #5f4633;
+    font-family: var(--font-family);
+    line-height: 1.75;
+    font-weight: 700;
+    font-size: 19px;
+}
+.row-4text button {
+    margin-top: 2rem;
+    padding: 7px 16px;
+    border: none;
+    border-radius: 50px;
+    /* The "Exact" Look */
+    background-color: #00754A; /* Transparent background */
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.row-4text button a {
+    font-family: var(--font-family);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px; /* Slightly smaller for the professional look */
+    color: white;   
+}
+
+/* Hover effect: Subtle fill */
+.row-4text button:hover {
+ background-color:rgb(0, 117, 74,0.9);
+}
+/* row 5 */
+.row-5{
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    text-align: center;
+}
+.row-5img {
+    overflow: hidden; /* Keeps everything clean */
+  
+}
+.row-5img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fills the box without stretching */
+    display: block;    /* Removes bottom gap */
+}
+
+
+.row-5text {
+    background-color:#f5f1eb;
+    width: 100%;
+    padding: 32px 48px;
+    
+}
+.row-5text h1{
+    color:  #00754A;
+    font-family: var(--font-family);
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0px 0px 24px;
+    padding-top: 3.2rem;
+}
+.row-5text p{
+    color: #00754A;
+    font-family: var(--font-family);
+    line-height: 1.8;
+    font-weight: 600;
+    font-size: 14px;
+}
+.row-5text button {
+    margin-top: 2rem;
+    padding: 7px 16px;
+    border-radius: 50px;
+    /* The "Exact" Look */
+    background-color:#f5f1eb; /* Transparent background */
+    border: 1px solid black;       /* Thin white border */
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.row-5text button a {
+    font-family: var(--font-family);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px; /* Slightly smaller for the professional look */
+    color: #00754A;    /* White text to match the border */
+    transition: .3s;
+}
+
+/* Hover effect: Subtle fill */
+.row-5text button:hover {
+   background-color:rgb(0, 117, 74,0.2);
+}
+
+
+/* row 6 */
+.row-6{
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+    text-align: center;
+    padding-bottom: 3.2rem;
+}
+.row-6img {
+    overflow: hidden; /* Keeps everything clean */
+}
+.row-6img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image fills the box without stretching */
+    display: block;    /* Removes bottom gap */
+}
+
+
+.row-6text {
+    background-color: #006342;
+    width: 110%;
+    padding: 32px 48px;
+}
+.row-6text h1{
+    color: white;
+    font-family: var(--font-family);
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0px 0px 24px;
+    padding-top: 3.2rem;
+}
+.row-6text p{
+    color:white;
+    font-family: var(--font-family);
+    line-height: 1.8;
+    font-weight: 600;
+    font-size: 14px;
+}
+.row-6text button {
+    margin-top: 2rem;
+    padding: 7px 16px;
+    border-radius: 50px;
+    /* The "Exact" Look */
+    background-color:  #006342; /* Transparent background */
+    border: 1px solid white;       /* Thin white border */
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.row-6text button a {
+    font-family: var(--font-family);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px; /* Slightly smaller for the professional look */
+    color:white;   
+}
+
+/* Hover effect: Subtle fill */
+.row-6text button:hover {
+ background-color: rgb(3, 74, 48);
+}
+
+/* Legal Disclaimer */
+
+.legalDisclaimer {
+    background-color: #ffffff; /* Pure white background */
+    padding: 32px 20px;       /* High top/bottom padding creates the 'white part' */
+    text-align: center;       /* Centers all text */
+}
+
+.legalDisclaimer .container {
+    max-width: 800px;         /* Keeps the text block narrow and readable */
+    margin: 0 20%;           /* Centers the container itself */
+}
+
+.p1{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.87); /* Soft black color */
+    line-height: 1.8;         /* Spacing between lines */
+    font-weight: 500;
+    margin-bottom: 90px;      /* Space between paragraphs */
+    font-family: var(--font-family);
+}
+
+.p2{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.87); /* Soft black color */
+    line-height: 1.8;         /* Spacing between lines */
+    font-weight: 500;
+    margin-top: 32px;
+    margin-bottom: 32px;      /* Space between paragraphs */
+    font-family: var(--font-family);
+}
+
+/* Footer  */
+.main-footer{
+    display: flex;
+    justify-content: flex-start;
+    border-top: 2px solid #e0e0e0;
+    gap: 40px;
+    padding: 48px 40px;
+    border-bottom: 2px solid #e0e0e0;
+}
+.footer-col{
+    width: 190px;
+}
+.footer-col h2{
+    font-size: 19px;
+    margin-bottom: 24px;
+    margin-left: 10px;
+}
+.footer-col ul{
+    list-style-type: none;
+}
+.footer-col ul li{
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: rgba(0, 0, 0, .58); /* Lighter gray for links */
+    font-size: 16px;
+    transition: 0.2s;
+    font-weight: 400;
+    line-height: 1.5;
+    font-family: var(--font-family);
+}
+
+.footer-col ul li:hover {
+    color:black; /* Darkens on hover */
+    cursor: pointer;
+}
+.copyright{
+    text-align: center;
+    padding: 20px;
+    color: rgba(0,0,0,.58);
+    font-family: var(--font-family);
+}
